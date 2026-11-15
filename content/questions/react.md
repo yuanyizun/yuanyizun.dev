@@ -1,17 +1,19 @@
-# React
+---
+title: Tell me about a project you built - (React)
+order: 13
+label: React
+---
 
 ## Question
 
 Tell me about a project you built - (React)
 
-## General Answer
+## Answer
 
 - Used React and TypeScript to build blocks for WordPress themes
 - Built a Node.js Express proxy in TypeScript to serve advertising assets for Momentum Media brand websites
 - Built an Angular and TypeScript advertisement component for ad delivery
 - Recently built a Next.js e-commerce storefront and personal portfolio sites with React and TypeScript
-
-## Answer
 
 ### What
 

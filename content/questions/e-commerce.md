@@ -8,14 +8,12 @@ label: E-commerce
 
 Tell me about a project you built - (E-commerce)
 
-## General Answer
+## Answer
 
 - Developed new themes and plugins for the WordPress e-commerce platform
 - Integrated payment gateways such as Stripe and PayPal and debug the payment process
 - Handled background tasks such as customer notifications and invoice generation
 - Integrated third-party platforms with REST APIs such as Salesforce, BigQuery, and EventsAir
-
-## Answer
 
 ### What
 

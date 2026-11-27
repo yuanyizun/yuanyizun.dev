@@ -16,4 +16,6 @@ Questions?
 
 3. The job description mentions AI coding tools. How does the team use them, and what does the review and testing process look like?
 
-4. What are the next stages of the interview process, and what should I prepare for the technical assessment?
+4. For this role, are you mainly looking for someone with deep Java experience, or is a strong backend background in another language still a good fit if they’re ready to ramp up on the JVM stack?
+
+5. What are the next stages of the interview process, and what should I prepare for the technical assessment?
